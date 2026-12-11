@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-edgar-xbrl-intel-actor",
+  "title": "SEC EDGAR Filings (10-K, 10-Q, 8-K, Form 4) & XBRL Financials Intelligence",
+  "description": "Zero-browser, zero-proxy Apify Actor powered by official SEC EDGAR REST APIs (data.sec.gov). Resolves stock tickers to CIKs, extracts recent 10-K/10-Q/8-K/Form 4 filings with direct document links, and computes XBRL financial fundamentals, Net Margin, YoY Revenue Growth, and Financial Health Score.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile"
+}

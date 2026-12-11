@@ -1,0 +1,18 @@
+{
+  "name": "sec-edgar-xbrl-intel-actor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-browser Apify Actor for SEC EDGAR filings (10-K, 10-Q, 8-K, Form 4) & XBRL financial fundamentals with Net Margin, YoY Growth & Health Score via official data.sec.gov API.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node src/main.js --local-test"
+  },
+  "dependencies": {
+    "apify": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

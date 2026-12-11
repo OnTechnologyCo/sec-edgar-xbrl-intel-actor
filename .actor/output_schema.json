@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "SEC EDGAR Filings & XBRL Financials Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Structured SEC EDGAR Company & Filing Intelligence",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
